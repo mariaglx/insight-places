@@ -2,7 +2,7 @@
 
 Banco de dados de uma plataforma fictícia de aluguel de hospedagens, com clientes, proprietários, hospedagens, reservas e avaliações. O repositório tem a estrutura do banco, os dados de exemplo e as consultas, stored procedures, funções, triggers e views que escrevi em cima dele.
 
-> Projeto desenvolvido durante os cursos de SQL com MySQL da Alura. Os dados são fictícios.
+> Projeto desenvolvido em maio de 2026, durante os cursos de SQL com MySQL da Alura. Os dados são fictícios.
 
 ## O que tem aqui
 
